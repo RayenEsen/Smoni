@@ -1,0 +1,9 @@
+// export const apiUrl = "https://caddies.gerardladekan.com/api/";
+//  export const imageUrl = "https://caddies.gerardladekan.com/storage/";
+// export const imageUrl = "https://caddies.gerardladekan.com/storage/";
+// export const apiUrl = "http://192.168.1.228:8000/api/";
+// export const imageUrl = "http://192.168.1.228:8000/storage/";
+// export const pdfUrl ="http://192.168.1.228:8000/"
+export const apiUrl = "https://api.smoni.fr/api/";
+export const imageUrl = "https://api.smoni.fr/storage/";
+export const pdfUrl ="https://api.smoni.fr/"
